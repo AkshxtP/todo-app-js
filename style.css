@@ -1,0 +1,145 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background: #0f172a;
+  color: #e2e8f0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;   /* left-right center */
+  align-items: flex-start;   /* top align */
+  padding: 40px 20px;
+}
+
+
+
+.container{
+  width: 100%;
+  max-width: 560px;
+  background: #111c33;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #26344f;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  margin-top: 10px;
+}
+
+.top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+h1{
+  font-size: 28px;
+}
+
+.subtitle{
+  font-size: 13px;
+  color: #94a3b8;
+  margin-top: 4px;
+}
+
+.input-area{
+  display: flex;
+  gap: 10px;
+}
+
+input{
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #2b3a57;
+  background: #0b1220;
+  color: #e2e8f0;
+  outline: none;
+}
+
+input:focus{
+  border-color: #3b82f6;
+}
+
+button{
+  padding: 12px 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  font-weight: 700;
+}
+
+button:hover{
+  opacity: 0.9;
+}
+
+.danger-btn{
+  background: #ef4444;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
+
+.error{
+  margin-top: 10px;
+  color: #f87171;
+  font-size: 14px;
+  min-height: 18px;
+}
+
+.counter{
+  margin-top: 6px;
+  font-size: 13px;
+  color: #94a3b8;
+  margin-bottom: 12px;
+}
+
+.task-list{
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.task{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid #2b3a57;
+  background: #0b1220;
+}
+
+.task p{
+  font-size: 15px;
+}
+
+.task small{
+  display: block;
+  margin-top: 3px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.task.done p{
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.task-actions{
+  display: flex;
+  gap: 8px;
+}
+
+.small-btn{
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: #334155;
+  font-weight: 600;
+}
